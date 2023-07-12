@@ -11,7 +11,7 @@
 ````
 object? userParameter = context.RequestServices.GetRequiredService<RequestParameter>().Parameter;
 ````
-- `HttpResponseMessage Send(HttpRequestMessage request, object? parameter = null)` - аналогичен методу `HttpResponseMessage Send(HttpRequestMessage request)` класса `System.Net.Http.HttpClient`, кроме того, так же как выше можно передать пользовательский объект `parameter`.
+- `HttpResponseMessage Send(HttpRequestMessage request, object? parameter = null)` - аналогичен методу `HttpResponseMessage Send(HttpRequestMessage request)` класса `System.Net.Http.HttpClient`, кроме того, так же, как выше можно передать пользовательский объект `parameter`.
 - `string GetLink(string path, object? parameter = null)` - возвращает авторизованную ссылку для доступа по маршруту `path` без помощи коннектора, например, обычным веб-браузером. Важно, что инструмент доступа должен поддерживать обработку _cookie_! Так же, как выше, можно передать пользовательский объект `parameter`, который так же доступен на сервере, с той разницей, что он доступен всё время сессии во время любого запроса, если находится в области видимости на стороне, осуществившей вызов `GetLink(...)`.
 
 **Раньше:** ([Runner](Runner-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([RequestParameter](RequestParameter-ru))

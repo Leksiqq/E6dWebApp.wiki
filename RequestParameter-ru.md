@@ -4,4 +4,4 @@
 
 ### Свойства
 
-- public object? Parameter { get; } - ссылка на пользовательский объект, переданный в методы `Get`, `Send` или `GetLink` коннектора [IConnector](IConnector-ru).
+- `public object? Parameter { get; }` - ссылка на пользовательский объект, переданный в методы `Get`, `Send` или `GetLink` коннектора [IConnector](IConnector-ru).

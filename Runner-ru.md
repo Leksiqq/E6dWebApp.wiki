@@ -36,6 +36,17 @@ public class Implementer: Runner
         }
     }
     ...
+    protected override void ConfigureBuilder(WebApplicationBuilder builder)
+    {
+        builder.Services.AddSingleton(this);
+        builder.Services.AddRazorPages();
+    }
+
+    protected override void ConfigureApplication(WebApplication app)
+    {
+        app.MapRazorPages();
+    }
+
 }
 ````
 `Program.cs`:

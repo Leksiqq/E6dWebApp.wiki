@@ -5,3 +5,6 @@
 ### Свойства
 
 - `public object? Parameter { get; }` - ссылка на пользовательский объект, переданный в методы `Get`, `Send` или `GetLink` коннектора [IConnector](IConnector-ru).
+
+
+**Раньше:** ([IConnector](IConnector-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([Демо:Helloer](Демо-Helloer-ru))

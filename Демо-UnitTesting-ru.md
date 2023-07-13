@@ -13,7 +13,7 @@
 - [Server](../blob/master/Demo/UnitTesting/Server/Server.cs) - класс-конфигуратор, соответствующий ограничению 1 выше.
 - [IStringProvider](../blob/master/Demo/UnitTesting/Server/IStringProvider.cs) - интерфейс доступа к данным. В нашем случае описывает единственный метод `string? Get(int id)`, должен где-то по номеру брать строку, а при выходе за какие-то границы, возвращать `null`.
 - [StringProvider](../blob/master/Demo/UnitTesting/Server/StringProvider.cs) - конкретная реализация `IStringProvider`. Для нашего демонстрационного случая возвращает случайную строку.
-- [Controllers.HomeController](../blob/master/Demo/UnitTesting/Server/Controllers/HomeController.cs) - контроллер с единственным методом, который получает строку у провайдера и, по нашим ожиданиям, записывает её в поток ответа в обратном порядке.
+- [Controllers.HomeController](../blob/master/Demo/UnitTesting/Server/Controllers/HomeController.cs) - контроллер с единственным методом, который получает строку у провайдера и, по нашим ожиданиям, записывает её в поток ответа в обратном порядке, а если строка не найдена, возвращает код `404 NotFound`.
 
 
 

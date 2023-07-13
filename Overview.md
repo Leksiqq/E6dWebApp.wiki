@@ -13,6 +13,11 @@ All classes are contained in the `Net.Leksi.E6dWebApp` namespace.
 
 **Important**: It is recommended that any project that uses this library be created as an **Empty ASP.Net Core** template, otherwise it will be difficult to add this framework (at least I don't know how to do it)!
 
+It is also proposed to familiarize yourself with the demonstration projects:
+- [Demo:Helloer](Demo-Helloer-en) - shows how to use the `GetLink` connector method.
+- [Demo:InterfaceImplementer](Demo-InterfaceImplementer-en) - shows how to use the built-in web server to generate class source files.
+- [Demo:UnitTesting](Demo-UnitTesting-en) - shows how to write unit tests for a web application.
+
 Sources are [here](../tree/master)
 
 NuGet package: [Net.Leksi.E6dWebApp](https://www.nuget.org/packages/Net.Leksi.E6dWebApp/)

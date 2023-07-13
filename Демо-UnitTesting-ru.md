@@ -27,7 +27,7 @@
 Начнём с того, как создать тестовый проект. Если при создании проекта выбрать NUnit-проект, то будет довольно затруднительно сделать его проектом на платформе ASP.NET. Поэтому пойдём более лёгким путём. Создадим проект по шаблону **Пустой шаблон ASP.Net Core**, а затем назначим его консольным приложением и добавим **nuget**-пакеты: `Microsoft.NET.Test.Sdk`, `NUnit`, `NUnit3TestAdapter`. Файл `Program.cs`, созданный автоматически, удаляем. 
 
 Наш проект содержит следующие классы:
-- [Tests](../blob/master/Demo/UnitTesting/TestApplication/Tests.cs) - класс собственно тестов, как это положено в NUnit.
+- [Tests](../blob/master/Demo/UnitTesting/TestApplication/Tests.cs) - класс собственно тестов, как это положено в NUnit, одновременно это расширение класса [Runner](Runner-ru).
 - [MockStringProvider](../blob/master/Demo/UnitTesting/TestApplication/MockStringProvider.cs) - вспомогательный класс - реализация интерфейса [IStringProvider](../blob/master/Demo/UnitTesting/Server/IStringProvider.cs), которым мы будем подменять настоящий провайдер.
 
 **Раньше:** ([Демо:InterfaceImplementer](Демо-InterfaceImplementer-ru)) **Начало:**([Обзор](Обзор))

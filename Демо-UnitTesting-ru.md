@@ -17,6 +17,8 @@
 - [Program](../blob/master/Demo/UnitTesting/Server/Program.cs) - операторы верхнего уровня, запускающие приложение.
 
 Мы можем запустить сервер и делать запросы:
+![Браузер](11.png)
+![Браузер](12.png)
 
 
 **Раньше:** ([Демо:InterfaceImplementer](Демо-InterfaceImplementer-ru)) **Начало:**([Обзор](Обзор))

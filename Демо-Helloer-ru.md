@@ -2,7 +2,7 @@
 
 Программа показывает, как использовать метод коннектора `GetLink`.
 
-Установить её можно [отсюда](../releases/download/v1.0.0/Helloer-1.0.0-setup.exe)
+Установить её можно [отсюда](../releases/download/v1.0.0/Helloer-1.0.0-7z.exe)
 
 Исходники лежат [здесь](../tree/master/Demo/Helloer)
 

@@ -9,7 +9,7 @@
 1. это приложение должно иметь методы соответствующие делегатам `Action<WebApplicationBuilder>` и `Action<WebApplication>` внутри которых должна происходить вся настройка.
 2. условные _источники данных_ должны быть доступны через внедрение зависимости.
 
-<a href="blob/master/Demo/UnitTesting/Server/Server.cs" target="_blank">Server.cs</a>
+<a href="../blob/master/Demo/UnitTesting/Server/Server.cs" target="_blank">Server.cs</a>
 
 
 **Раньше:** ([Демо:InterfaceImplementer](Демо-InterfaceImplementer-ru)) **Начало:**([Обзор](Обзор))

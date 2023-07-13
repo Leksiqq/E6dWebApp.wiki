@@ -31,7 +31,7 @@
 - [MockStringProvider](../blob/master/Demo/UnitTesting/TestApplication/MockStringProvider.cs) - вспомогательный класс - реализация интерфейса [IStringProvider](../blob/master/Demo/UnitTesting/Server/IStringProvider.cs), которым мы будем подменять настоящий провайдер.
 
 Вся логика видна в исходниках, вкратце:
-- передаём в `MockStringProvider` некоторое количество проверенных пар прямых и инвертированных строк:
+- передаём в `MockStringProvider` некоторое количество проверенных пар прямых и инвертированных строк
 ````
     private readonly Dictionary<string, string> _pattern = new()
     {
@@ -49,6 +49,21 @@
     }
 
 ````
-- заменяем в 
+- заменяем при конфигурации `WebApplicationBuilder` использованную реализацию `IStringProvider`
+````
+    protected override void ConfigureBuilder(WebApplicationBuilder builder)
+    {
+        // добавляем сборку сервера как часть нашего встроенного веб-сервера
+        IMvcBuilder mvcBuilder = builder.Services.AddControllersWithViews();
+        mvcBuilder.AddApplicationPart(typeof(Server).Assembly);
+
+        _server.ConfigureBuilder(builder);
+
+        // заменяем реализацию
+        builder.Services.RemoveAll<IStringProvider>();
+        builder.Services.AddSingleton<IStringProvider>(_stringProvider);
+    }
+
+````
 
 **Раньше:** ([Демо:InterfaceImplementer](Демо-InterfaceImplementer-ru)) **Начало:**([Обзор](Обзор))

@@ -30,4 +30,25 @@
 - [Tests](../blob/master/Demo/UnitTesting/TestApplication/Tests.cs) - класс собственно тестов, как это положено в NUnit, одновременно это расширение класса [Runner](Runner-ru).
 - [MockStringProvider](../blob/master/Demo/UnitTesting/TestApplication/MockStringProvider.cs) - вспомогательный класс - реализация интерфейса [IStringProvider](../blob/master/Demo/UnitTesting/Server/IStringProvider.cs), которым мы будем подменять настоящий провайдер.
 
+Вся логика видна в исходниках, вкратце:
+- передаём в `MockStringProvider` некоторое количество проверенных пар прямых и инвертированных строк:
+````
+    private readonly Dictionary<string, string> _pattern = new()
+    {
+        { "arozaupalanalapuazora", "arozaupalanalapuazora" },
+        { "12345", "54321" },
+    };
+    private readonly MockStringProvider _stringProvider;
+
+    public Tests()
+    {
+        _stringProvider = new()
+        {
+            Strings = _pattern.Keys.ToList(),
+        };
+    }
+
+````
+- заменяем в 
+
 **Раньше:** ([Демо:InterfaceImplementer](Демо-InterfaceImplementer-ru)) **Начало:**([Обзор](Обзор))

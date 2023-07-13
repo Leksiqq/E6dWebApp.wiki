@@ -5,7 +5,7 @@ This demo solution includes two projects:
 - `TestApplication` - appropriate unit tests.
 
 ## `Server`
-He does not know that he will be tested and _almost_ is not "imprisoned" for this. _Almost_ means two things.
+It does not know that he will be tested and _almost_ is not "imprisoned" for this. _Almost_ means two things.
 1. This application must have methods corresponding to the `Action<WebApplicationBuilder>` and `Action<WebApplication>` delegates within which all configuration must take place.
 2. conditional _data sources_ must be available through dependency injection via interfaces.
 

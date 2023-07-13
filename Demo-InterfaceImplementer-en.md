@@ -24,4 +24,4 @@ After processing, a notebook opens with the result. For ease of demonstration, w
 In order to make sure that everything went well, we will paste the resulting code into the **Visual Studio** editor, and make sure that there are no problems, and everything is nicely formatted.
 ![Visual Studio](6.png)
 
-**Before:** ([Demo:Helloer](Demo-Helloer-en)) **Start:**([Overview](Overview)) **Next:**([Demo:UnitTesting](Demo-UnitTesting -ru))
+**Before:** ([Demo:Helloer](Demo-Helloer-en)) **Start:**([Overview](Overview)) **Next:**([Demo:UnitTesting](Demo-UnitTesting-en))

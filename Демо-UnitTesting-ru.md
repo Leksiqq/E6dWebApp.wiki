@@ -65,5 +65,29 @@
     }
 
 ````
-
+- проверяем, что сервер действительно инвертирует строки
+````
+   [Test]
+    public void TestIfReverse()
+    {
+        for (int i = 0; i < _pattern.Count; ++i)
+        {
+            string response = _connector.Get($"/{i}").ReadToEnd();
+            Assert.AreEqual(response, _pattern[_stringProvider.Strings[i]]);
+        }
+    }
+````
+- проверяем, что вне диапазона значений действительно возвращается код `404 Not Found`
+````
+    [Test]
+    public void TestIfOutOfOrder()
+    {
+        int[] badIds = new int[] { -20, _pattern.Count, _pattern.Count + 50};
+        for (int i = 0; i < badIds.Length; ++i)
+        {
+            AggregateException? aex = Assert.Throws<AggregateException>(() => _connector.Get($"/{badIds[i]}"));
+            Assert.IsInstanceOf<HttpRequestException>(aex!.InnerExceptions[0], "Response status code does not indicate success: 404 (Not Found).");
+        }
+    }
+````
 **Раньше:** ([Демо:InterfaceImplementer](Демо-InterfaceImplementer-ru)) **Начало:**([Обзор](Обзор))

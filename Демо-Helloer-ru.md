@@ -28,4 +28,4 @@
 
 ![Браузер](5.png)
 
-**Раньше:** ([RequestParameter](RequestParameter-ru)) **Начало:**([Обзор](Обзор))
+**Раньше:** ([RequestParameter](RequestParameter-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([Демо:InterfaceImplementer](Демо-InterfaceImplementer-ru))

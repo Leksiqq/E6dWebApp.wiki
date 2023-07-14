@@ -7,6 +7,10 @@ This demo solution includes two projects:
 - `TestApplication` - appropriate unit tests.
 
 ## `Server`
+You can install it [here](../releases/download/v1.0.7/Server-1.0.0-7z.exe): extract the archive and run `Net.Leksi.E6dWebApp.Demo.UnitTesting.Server.exe`.
+
+Sources are [here](../tree/master/Demo/UnitTesting/Server)
+
 It does not know that he will be tested and _almost_ is not designed for this. _Almost_ means two things.
 1. This application must have methods corresponding to the `Action<WebApplicationBuilder>` and `Action<WebApplication>` delegates within which all configuration must take place.
 2. conditional _data sources_ must be available through dependency injection via interfaces.
@@ -25,6 +29,7 @@ We can start the server and make requests:
 Now we would like to create a project with unit tests to make sure that these are indeed inverted strings.
 
 ## `TestApplication`
+Sources are [here](../tree/master/Demo/UnitTesting/TestApplication)
 
 Let's start with how to create a test project. If you select a NUnit project when creating a project, it will be quite difficult to make it an ASP.NET project. So let's go the easy way. Let's create a project using the template **Empty ASP.Net Core Template**, and then assign it as a console application and add **nuget** packages: `Microsoft.NET.Test.Sdk`, `NUnit`, `NUnit3TestAdapter`. The `Program.cs` file created automatically is deleted.
 

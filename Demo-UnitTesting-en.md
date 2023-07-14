@@ -62,8 +62,8 @@ All the logic is visible in the source code, in short:
          _server.ConfigureBuilder(builder);
 
          // replace implementation
-         builder.Services.RemoveAll<ITringProvider>();
-         builder.Services.AddSingleton<ITringProvider>(_stringProvider);
+         builder.Services.RemoveAll<IStringProvider>();
+         builder.Services.AddSingleton<IStringProvider>(_stringProvider);
      }
 
 ````

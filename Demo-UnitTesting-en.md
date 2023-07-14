@@ -42,7 +42,7 @@ All the logic is visible in the source code, in short:
 ````
      private readonly Dictionary<string, string> _pattern = new()
      {
-         { "arozupalanalapuazora", "arozaupalanalapuazora" },
+         {  "arozaupalanalapuazora", "arozaupalanalapuazora" },
          { "12345", "54321" },
      };
      private readonly MockStringProvider _stringProvider;

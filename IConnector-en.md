@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # IConnector interface
 
 The interface of the object provided by [Runner](Runner-ru) through which authorized requests to the server are made. _Authorized_ in this context means the following. Although the server listens on a randomly assigned TCP port, it can only be accessed using the `IConnector` object, or using a web browser via a special link created using the `IConnector` object (see below). For other requests, the server will return a `403 Forbidden` code.

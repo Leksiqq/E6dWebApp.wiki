@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Demo: InterfaceImplementer
 
 The program shows how to use the built-in web server to generate class source files. For demonstration purposes, let's solve a simple problem: generate implementations of simple interfaces without methods into classes that also implement the `System.ComponentModel.INotifyPropertyChanged` interface.

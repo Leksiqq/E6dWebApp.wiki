@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Demo: Helloer
 
 The program shows how to use the `GetLink` connector method.

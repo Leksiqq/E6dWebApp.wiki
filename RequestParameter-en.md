@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # RequestParameter class
 
 The carrier object type of the custom object passed to the server in parallel with the request. This object is available on the server through dependency injection.

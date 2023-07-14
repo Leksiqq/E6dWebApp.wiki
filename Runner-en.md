@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Runner class
 
 Manages the configuration, start and stop of the server, and provides authorized access to it.

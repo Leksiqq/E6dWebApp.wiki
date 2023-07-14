@@ -4,7 +4,7 @@
 
 The program shows how to use the `GetLink` connector method.
 
-You can install it [here](../releases/download/v1.0.4/Helloer-1.0.0-7z.exe): extract the archive and run `Net.Leksi.E6dWebApp.Demo.Helloer.exe`.
+You can install it [here](../releases/download/v1.0.7/Helloer-1.0.0-7z.exe): extract the archive and run `Net.Leksi.E6dWebApp.Demo.Helloer.exe`.
 
 Sources are [here](../tree/master/Demo/Helloer)
 

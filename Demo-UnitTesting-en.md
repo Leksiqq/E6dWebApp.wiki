@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Demo: UnitTesting
 
 This demo solution includes two projects:

@@ -9,7 +9,10 @@ The interface of the object provided by [Runner](Runner-ru) through which author
 
 ### Methods
 
-- `TextReader Get(string path, object? parameter = null, Action<HttpContext>? onRequest = null)` - makes a `GET` request to the server along the `path` route with optional parameters: a `parameter` object that can be used on the server side during request processing: `object? userParameter = context.RequestServices.GetRequiredService<RequestParameter>().Parameter;`
+- `TextReader Get(string path, object? parameter = null, Action<HttpContext>? onRequest = null)` - makes a `GET` request to the server along the `path` route with optional parameters: a `parameter` object that can be used on the server side during request processing: 
+````
+object? userParameter = context.RequestServices.GetRequiredService<RequestParameter>().Parameter;
+````
 and the `onRequest` delegate, which is called just before the request is processed by the built-in server, accepts the request context.
 - `HttpResponseMessage Send(HttpRequestMessage request, object? parameter = null, Action<HttpContext>? onRequest = null)` - same as `HttpResponseMessage Send(HttpRequestMessage request)` method of `System.Net.Http.HttpClient` class, except that same as above, you can pass a custom `parameter` object and an `onRequest` delegate.
 - `string GetLink(string path, object? parameter = null, Action<HttpContext>? onRequest = null)` - returns an authorized link for access via the `path` route without the help of a connector, for example, by a regular web browser. It is important that the access tool must support the handling of _cookie_ and the `307 Temporary Redirect` response code! Just as above, you can pass a custom `parameter` object, which is also available on the server (with the difference that it is available throughout the session during any request, if it is in scope on the side that made the call to `GetLink(. ..)`) and an `onRequest` delegate that is executed throughout the session before each request.

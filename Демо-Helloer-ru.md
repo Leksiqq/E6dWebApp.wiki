@@ -2,7 +2,7 @@
 
 Программа показывает, как использовать метод коннектора `GetLink`.
 
-Установить её можно [отсюда](../releases/download/v1.0.7/Helloer-1.0.0-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.Helloer.exe`.
+Установить её можно [отсюда](../releases/download/v1.1.0/Helloer-1.1.0-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.Helloer.exe`.
 
 Исходники лежат [здесь](../tree/master/Demo/Helloer)
 

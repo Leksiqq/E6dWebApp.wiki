@@ -6,7 +6,7 @@
 
 ## `Server`
 
-Установить его можно [отсюда](../releases/download/v1.0.7/Server-1.0.0-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.UnitTesting.Server.exe`.
+Установить его можно [отсюда](../releases/download/v1.1.0/Server-1.1.0-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.UnitTesting.Server.exe`.
 
 Исходники лежат [здесь](../tree/master/Demo/UnitTesting/Server)
 

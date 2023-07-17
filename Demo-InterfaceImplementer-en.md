@@ -5,7 +5,7 @@
 The program shows how to use the built-in web server to generate class source files. For demonstration purposes, let's solve a simple problem: generate implementations of simple interfaces without methods into classes that also implement the `System.ComponentModel.INotifyPropertyChanged` interface.
 
 
-You can install it [here](../releases/download/v1.0.7/InterfaceImplementer-1.0.0-7z.exe): unzip the archive and run `Net.Leksi.E6dWebApp.Demo.InterfaceImplementer.exe`.
+You can install it [here](../releases/download/v1.1.0/InterfaceImplementer-1.1.0-7z.exe): unzip the archive and run `Net.Leksi.E6dWebApp.Demo.InterfaceImplementer.exe`.
 
 Sources are [here](../tree/master/Demo/InterfaceImplementer)
 

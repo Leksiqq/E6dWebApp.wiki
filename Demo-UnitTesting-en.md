@@ -7,7 +7,7 @@ This demo solution includes two projects:
 - `TestApplication` - appropriate unit tests.
 
 ## `Server`
-You can install it [here](../releases/download/v1.1.0/Server-1.1.0-7z.exe): extract the archive and run `Net.Leksi.E6dWebApp.Demo.UnitTesting.Server.exe`.
+You can install it [here](../releases/download/v1.1.2/Server-1.1.2-7z.exe): extract the archive and run `Net.Leksi.E6dWebApp.Demo.UnitTesting.Server.exe`.
 
 Sources are [here](../tree/master/Demo/UnitTesting/Server)
 
@@ -61,7 +61,7 @@ All the logic is visible in the source code, in short:
      protected override void ConfigureBuilder(WebApplicationBuilder builder)
      {
          // add the server assembly as part of our embedded web server
-         IMvcBuilder mvcBuilder = builder.Services.AddControllersWithViews();
+         IMvcBuilder mvcBuilder = builder.Services.AddMvc();
          mvcBuilder.AddApplicationPart(typeof(Server).Assembly);
 
          _server.ConfigureBuilder(builder);

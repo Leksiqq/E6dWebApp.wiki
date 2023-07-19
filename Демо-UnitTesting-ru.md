@@ -6,7 +6,7 @@
 
 ## `Server`
 
-Установить его можно [отсюда](../releases/download/v1.1.0/Server-1.1.0-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.UnitTesting.Server.exe`.
+Установить его можно [отсюда](../releases/download/v1.1.2/Server-1.1.2-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.UnitTesting.Server.exe`.
 
 Исходники лежат [здесь](../tree/master/Demo/UnitTesting/Server)
 
@@ -63,7 +63,7 @@
     protected override void ConfigureBuilder(WebApplicationBuilder builder)
     {
         // добавляем сборку сервера как часть нашего встроенного веб-сервера
-        IMvcBuilder mvcBuilder = builder.Services.AddControllersWithViews();
+        IMvcBuilder mvcBuilder = builder.Services.AddMvc();
         mvcBuilder.AddApplicationPart(typeof(Server).Assembly);
 
         _server.ConfigureBuilder(builder);

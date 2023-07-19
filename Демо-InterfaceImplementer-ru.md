@@ -3,7 +3,7 @@
 Программа показывает, как использовать встроенный веб-сервер для генерации исходных файлов классов. Для целей демонстрации решим простую задачу: генерировать реализации простых интерфейсов без методов в классы, также реализующие интерфейс `System.ComponentModel.INotifyPropertyChanged`.
 
 
-Установить её можно [отсюда](../releases/download/v1.1.0/InterfaceImplementer-1.1.0-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.InterfaceImplementer.exe`.
+Установить её можно [отсюда](../releases/download/v1.1.2/InterfaceImplementer-1.1.2-7z.exe): распакуйте архив и запустите `Net.Leksi.E6dWebApp.Demo.InterfaceImplementer.exe`.
 
 Исходники лежат [здесь](../tree/master/Demo/InterfaceImplementer)
 

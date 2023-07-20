@@ -31,7 +31,7 @@ Now we would like to create a project with unit tests to make sure that these ar
 ## `TestApplication`
 Sources are [here](../tree/master/Demo/UnitTesting/TestApplication)
 
-Let's start with how to create a test project. If you select a NUnit project when creating a project, it will be quite difficult to make it an ASP.NET project. So let's go the easy way. Let's create a project using the template **Empty ASP.Net Core Template**, and then assign it as a console application and add **nuget** packages: `Microsoft.NET.Test.Sdk`, `NUnit`, `NUnit3TestAdapter`. The `Program.cs` file created automatically is deleted.
+Let's start with how to create a test project. Let's create a project using the template **Empty ASP.Net Core Template** and add **nuget** packages: `Microsoft.NET.Test.Sdk`, `NUnit`, `NUnit3TestAdapter`. We remove the `Program.cs` file created automatically. We also remove the `appsettings.json` file so that the appropriate file of the server under test is used.
 
 Our project contains the following classes:
 - [Tests](../blob/master/Demo/UnitTesting/TestApplication/Tests.cs) - the class of the actual tests, as it should be in NUnit, at the same time it is an extension of the [Runner](Runner-ru) class.

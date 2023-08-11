@@ -16,4 +16,4 @@ object? userParameter = context.RequestServices.GetRequiredService<RequestParame
 - `string GetLink(string path, object? parameter = null, Action<HttpContext>? onRequest = null)` - возвращает авторизованную ссылку для доступа по маршруту `path` без помощи коннектора, например, обычным веб-браузером. Важно, что инструмент доступа должен поддерживать обработку _cookie_ и кода ответа `307 Temporary Redirect`! Так же, как выше, можно передать пользовательский объект `parameter`, который так же доступен на сервере (с той разницей, что он доступен всё время сессии во время любого запроса, если находится в области видимости на стороне, осуществившей вызов `GetLink(...)`) и делегат `onRequest`, который выполняется всё время сессии перед каждым запросом.
 - `void ClearLink(string link)` - прекращает доступ по указанной ссылке, ранее созданной вызовом метода `GetLink(...)` и освобождает занятую для этого память.
 
-**Раньше:** ([Runner](Runner-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([RequestParameter](RequestParameter-ru))
+**Раньше:** ([Runner](Runner-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([RequestParameter](RequestParameter-ru))

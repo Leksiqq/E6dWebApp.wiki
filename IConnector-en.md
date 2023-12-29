@@ -6,7 +6,7 @@ The interface of the object provided by [Runner](Runner-ru) through which author
 
 ### Properties
 - `bool IsConnected { get; }` - informs if the connector is connected to the server.
-
+- `bool RedirectConsoleOut { get; set; }` - specifies whether console output from the request handler should be redirected. If set to `true`, calls to `Console.Write(...)` and `Console.WriteLine(...)` will be printed to the running application's console, otherwise not. By default, the specified redirection is disabled.
 ### Methods
 
 - `TextReader Get(string path, object? parameter = null, Action<HttpContext>? onRequest = null)` - makes a `GET` request to the server along the `path` route with optional parameters: a `parameter` object that can be used on the server side during request processing: 
